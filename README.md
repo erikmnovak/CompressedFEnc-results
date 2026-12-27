@@ -4,6 +4,7 @@ Data for Sections 7 through 9 of *CompressedFEnc for computing small finite enco
 
 - [Kerber and Lam presentations, version 1](https://doi.org/10.3217/rxedk-qyq77) · [`.fenc` specification](https://github.com/erikmnovak/fenc-format)
 - [Results for 1,254 inputs](results.csv) · [33 exclusions](excluded.csv) · [Release files](https://github.com/erikmnovak/CompressedFEnc-results/releases)
+- [Decode the certificates and reproduce the planar timing procedure](decoder/)
 
 ## Find an encoding
 
